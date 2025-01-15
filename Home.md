@@ -77,27 +77,6 @@ async function handleRegister(event) {
 }
 ```
 
-## Benutzerregistrierung
-
-```
-async function handleRegister(event) {
-  event.preventDefault();
-
-  const salt = crypto.getRandomValues(new Uint8Array(16));
-  const { encodedHash } = await hashPassword(password);
-
-  await fetch("http://localhost:8080/register", {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      email,
-      passwordHash: encodedHash,
-      salt: btoa(String.fromCharCode(...salt)),
-    }),
-  });
-}
-```
-
 ---
 
 ## Backend
