@@ -29,7 +29,7 @@ Der PasswordSafe ist ein Projekt, das sich auf die sichere Verwaltung von Passw√
 
 ### **Komponentenstruktur**
 Die Navigation erfolgt mit `react-router-dom`:
-```javascript
+javascript
 <Routes>
   <Route path="/" element={<Home />} />
   <Route path="/register" element={<Register />} />
